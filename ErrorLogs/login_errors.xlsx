@@ -1,0 +1,164 @@
+Username: student, Password: Password123, Error: 
+Username: student, Password: Password123, Error: 
+Username: student, Password: Password123, Error: 
+Username: student3, Password: password123, Error: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id="loop-container"]/div/article/div[2]/div/div/div/a"}
+  (Session info: chrome=139.0.7258.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+	GetHandleVerifier [0x0x89ffc3+65331]
+	GetHandleVerifier [0x0x8a0004+65396]
+	(No symbol) [0x0x693f63]
+	(No symbol) [0x0x6dc99e]
+	(No symbol) [0x0x6dcd3b]
+	(No symbol) [0x0x7253d2]
+	(No symbol) [0x0x701524]
+	(No symbol) [0x0x722bcb]
+	(No symbol) [0x0x7012d6]
+	(No symbol) [0x0x6d0910]
+	(No symbol) [0x0x6d1784]
+	GetHandleVerifier [0x0xae38b3+2439203]
+	GetHandleVerifier [0x0xadeae2+2419282]
+	GetHandleVerifier [0x0x8c712a+225434]
+	GetHandleVerifier [0x0x8b6e08+159096]
+	GetHandleVerifier [0x0x8bdd5d+187597]
+	GetHandleVerifier [0x0x8a7ad8+96840]
+	GetHandleVerifier [0x0x8a7c62+97234]
+	GetHandleVerifier [0x0x89277a+9962]
+	BaseThreadInitThunk [0x0x76d05d49+25]
+	RtlInitializeExceptionChain [0x0x779bd2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x779bd281+561]
+
+Username: student4, Password: password123, Error: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id="loop-container"]/div/article/div[2]/div/div/div/a"}
+  (Session info: chrome=139.0.7258.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+	GetHandleVerifier [0x0x89ffc3+65331]
+	GetHandleVerifier [0x0x8a0004+65396]
+	(No symbol) [0x0x693f63]
+	(No symbol) [0x0x6dc99e]
+	(No symbol) [0x0x6dcd3b]
+	(No symbol) [0x0x7253d2]
+	(No symbol) [0x0x701524]
+	(No symbol) [0x0x722bcb]
+	(No symbol) [0x0x7012d6]
+	(No symbol) [0x0x6d0910]
+	(No symbol) [0x0x6d1784]
+	GetHandleVerifier [0x0xae38b3+2439203]
+	GetHandleVerifier [0x0xadeae2+2419282]
+	GetHandleVerifier [0x0x8c712a+225434]
+	GetHandleVerifier [0x0x8b6e08+159096]
+	GetHandleVerifier [0x0x8bdd5d+187597]
+	GetHandleVerifier [0x0x8a7ad8+96840]
+	GetHandleVerifier [0x0x8a7c62+97234]
+	GetHandleVerifier [0x0x89277a+9962]
+	BaseThreadInitThunk [0x0x76d05d49+25]
+	RtlInitializeExceptionChain [0x0x779bd2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x779bd281+561]
+
+Username: student5, Password: password123, Error: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id="loop-container"]/div/article/div[2]/div/div/div/a"}
+  (Session info: chrome=139.0.7258.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+	GetHandleVerifier [0x0x89ffc3+65331]
+	GetHandleVerifier [0x0x8a0004+65396]
+	(No symbol) [0x0x693f63]
+	(No symbol) [0x0x6dc99e]
+	(No symbol) [0x0x6dcd3b]
+	(No symbol) [0x0x7253d2]
+	(No symbol) [0x0x701524]
+	(No symbol) [0x0x722bcb]
+	(No symbol) [0x0x7012d6]
+	(No symbol) [0x0x6d0910]
+	(No symbol) [0x0x6d1784]
+	GetHandleVerifier [0x0xae38b3+2439203]
+	GetHandleVerifier [0x0xadeae2+2419282]
+	GetHandleVerifier [0x0x8c712a+225434]
+	GetHandleVerifier [0x0x8b6e08+159096]
+	GetHandleVerifier [0x0x8bdd5d+187597]
+	GetHandleVerifier [0x0x8a7ad8+96840]
+	GetHandleVerifier [0x0x8a7c62+97234]
+	GetHandleVerifier [0x0x89277a+9962]
+	BaseThreadInitThunk [0x0x76d05d49+25]
+	RtlInitializeExceptionChain [0x0x779bd2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x779bd281+561]
+
+Username: student, Password: Password123, Error: 
+Username: student, Password: Password123, Error: 
+Username: student, Password: Password123, Error: 
+Username: student, Password: Password123, Error: 
+Username: student3, Password: password123, Error: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id="loop-container"]/div/article/div[2]/div/div/div/a"}
+  (Session info: chrome=139.0.7258.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+	GetHandleVerifier [0x0xa0ffc3+65331]
+	GetHandleVerifier [0x0xa10004+65396]
+	(No symbol) [0x0x803f63]
+	(No symbol) [0x0x84c99e]
+	(No symbol) [0x0x84cd3b]
+	(No symbol) [0x0x8953d2]
+	(No symbol) [0x0x871524]
+	(No symbol) [0x0x892bcb]
+	(No symbol) [0x0x8712d6]
+	(No symbol) [0x0x840910]
+	(No symbol) [0x0x841784]
+	GetHandleVerifier [0x0xc538b3+2439203]
+	GetHandleVerifier [0x0xc4eae2+2419282]
+	GetHandleVerifier [0x0xa3712a+225434]
+	GetHandleVerifier [0x0xa26e08+159096]
+	GetHandleVerifier [0x0xa2dd5d+187597]
+	GetHandleVerifier [0x0xa17ad8+96840]
+	GetHandleVerifier [0x0xa17c62+97234]
+	GetHandleVerifier [0x0xa0277a+9962]
+	BaseThreadInitThunk [0x0x76d05d49+25]
+	RtlInitializeExceptionChain [0x0x779bd2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x779bd281+561]
+
+Username: student4, Password: password123, Error: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id="loop-container"]/div/article/div[2]/div/div/div/a"}
+  (Session info: chrome=139.0.7258.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+	GetHandleVerifier [0x0xa0ffc3+65331]
+	GetHandleVerifier [0x0xa10004+65396]
+	(No symbol) [0x0x803f63]
+	(No symbol) [0x0x84c99e]
+	(No symbol) [0x0x84cd3b]
+	(No symbol) [0x0x8953d2]
+	(No symbol) [0x0x871524]
+	(No symbol) [0x0x892bcb]
+	(No symbol) [0x0x8712d6]
+	(No symbol) [0x0x840910]
+	(No symbol) [0x0x841784]
+	GetHandleVerifier [0x0xc538b3+2439203]
+	GetHandleVerifier [0x0xc4eae2+2419282]
+	GetHandleVerifier [0x0xa3712a+225434]
+	GetHandleVerifier [0x0xa26e08+159096]
+	GetHandleVerifier [0x0xa2dd5d+187597]
+	GetHandleVerifier [0x0xa17ad8+96840]
+	GetHandleVerifier [0x0xa17c62+97234]
+	GetHandleVerifier [0x0xa0277a+9962]
+	BaseThreadInitThunk [0x0x76d05d49+25]
+	RtlInitializeExceptionChain [0x0x779bd2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x779bd281+561]
+
+Username: student5, Password: password123, Error: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id="loop-container"]/div/article/div[2]/div/div/div/a"}
+  (Session info: chrome=139.0.7258.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+	GetHandleVerifier [0x0xa0ffc3+65331]
+	GetHandleVerifier [0x0xa10004+65396]
+	(No symbol) [0x0x803f63]
+	(No symbol) [0x0x84c99e]
+	(No symbol) [0x0x84cd3b]
+	(No symbol) [0x0x8953d2]
+	(No symbol) [0x0x871524]
+	(No symbol) [0x0x892bcb]
+	(No symbol) [0x0x8712d6]
+	(No symbol) [0x0x840910]
+	(No symbol) [0x0x841784]
+	GetHandleVerifier [0x0xc538b3+2439203]
+	GetHandleVerifier [0x0xc4eae2+2419282]
+	GetHandleVerifier [0x0xa3712a+225434]
+	GetHandleVerifier [0x0xa26e08+159096]
+	GetHandleVerifier [0x0xa2dd5d+187597]
+	GetHandleVerifier [0x0xa17ad8+96840]
+	GetHandleVerifier [0x0xa17c62+97234]
+	GetHandleVerifier [0x0xa0277a+9962]
+	BaseThreadInitThunk [0x0x76d05d49+25]
+	RtlInitializeExceptionChain [0x0x779bd2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x779bd281+561]
+
+Username: student, Password: Password123, Error: 
